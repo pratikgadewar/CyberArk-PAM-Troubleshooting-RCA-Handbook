@@ -1,0 +1,18 @@
+Symptom,InitialScope,StartComponent,FirstEvidence,EscalateWhen
+Multiple PAM workflows fail,Shared service,Digital Vault,Health and cross-component impact,Wide outage or security concern
+One component cannot reach Vault,Component specific,Digital Vault,Component health and event correlation,Service identity or integrity concern
+PVWA portal unavailable,Web service,PVWA,Approved web and service monitoring,Many users affected
+Login fails,Identity,PVWA,Authentication category and identity status,Authentication control or mass failure
+Account not visible,Authorization,PVWA,Approved access scope and ownership,Unexpected permission changes
+Verify fails,Credential operation,CPM,Operation history and account scope,Lockout or drift risk
+Password change fails,Target group,CPM,Operation category and target owner evidence,Wide rotation impact
+Reconcile operation fails,Recovery workflow,CPM,Approved recovery prerequisites,Credential recovery risk
+Operations not progressing,Queue or service,CPM,Processing history and health,Many accounts affected
+Connect action unavailable,Authorization,PSM,Role and connection assignment,Unexpected access impact
+Session disconnects,Session stage,PSM,Session metadata and target owner evidence,Control impairment
+Recording not reviewable,Audit control,PSM,Authorized record status,Recording integrity concern
+Retrieval service unavailable,Application dependency,CP-CCP,Provider and application status,Consumer service outage
+Credential retrieval denied,Application identity,CP-CCP,Authorization and trust review,Unexpected access/control change
+Lookup fails,Account scope,CP-CCP,Result category and account metadata,Unexpected secret selection
+Replication freshness warning,Recovery readiness,HA-DR,Last healthy replication and threshold,Recovery objective at risk
+Post-change service degradation,Change scope,Upgrade-Migration,Pre/post baseline and approval,Rollback or major incident criteria
